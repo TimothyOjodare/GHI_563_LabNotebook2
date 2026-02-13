@@ -210,11 +210,11 @@ This machine learning analysis evaluated the "Thrive at Work" wellness program f
 These are your burnt-out employees struggling with work-life balance. They're tired, stressed, and despite having good workplace relationships, they can't seem to find time for self-care.
 
 **Characteristics:**
-- 😴 **Poor Sleep:** Averaging 4-5/10 on sleep quality (well below average)
-- 😰 **High Stress:** Stress scores of 6-7/10 (above average)
-- 🤝 **Strong Social Bonds:** Good workplace support (7/10)
-- 📱 **Moderate Engagement:** App usage around 50/100
-- 🏃 **Low Activity:** Minimal baseline physical activity
+- **Poor Sleep:** Averaging 4-5/10 on sleep quality (well below average)
+- **High Stress:** Stress scores of 6-7/10 (above average)
+- **Strong Social Bonds:** Good workplace support (7/10)
+- **Moderate Engagement:** App usage around 50/100
+- **Low Activity:** Minimal baseline physical activity
 
 **What they need:**
 - Sleep hygiene workshops and education
@@ -269,10 +269,10 @@ Your "middle of the road" employees. They're interested in wellness but need str
 Your self-motivated high performers. They're already active, tech-savvy, and don't need hand-holding. They want advanced challenges and opportunities to lead others.
 
 **Characteristics:**
-- 🏃‍♂️ **Already Active:** Baseline activity 6-8 hrs/week (well above average)
-- 📱 **High App Engagement:** Usage scores of 75-80/100
-- 💪 **Strong Self-Efficacy:** High confidence in ability to change (8-9/10)
-- 🎯 **Goal-Oriented:** Set and achieve ambitious targets
+-  **Already Active:** Baseline activity 6-8 hrs/week (well above average)
+-  **High App Engagement:** Usage scores of 75-80/100
+-  **Strong Self-Efficacy:** High confidence in ability to change (8-9/10)
+-  **Goal-Oriented:** Set and achieve ambitious targets
 
 **What they need:**
 - Advanced fitness challenges (marathons, triathlons)
